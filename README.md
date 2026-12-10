@@ -95,7 +95,7 @@ Evaluated across 4,200 users using a **Chi-Square SRM check**, **Two-Proportion 
 ```text
 mealpulse-blr/
 ├── scripts/
-│   ├── 01_fetch_external_apis.py     # Live Open-Meteo (2026 BLR weather) & OSRM road-distance ETL
+│   ├── 01_fetch_apis.py     # Live Open-Meteo (2026 BLR weather) & OSRM road-distance ETL
 │   ├── 02_generate_and_load_db.py    # API-anchored simulation + SQLite loader with FK enforcement
 │   ├── 03_run_sql_analytics.py       # Runs 7 SQL diagnostics & exports Star Schema CSVs for Power BI
 │   └── 04_ab_test_and_simulator.py   # SRM check, Z-test/Welch's t-test readout & 5-lever profit simulator
@@ -128,7 +128,7 @@ python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 
-python scripts/01_fetch_external_apis.py
+python scripts/01_fetch_apis.py
 python scripts/02_generate_and_load_db.py
 python scripts/03_run_sql_analytics.py
 python scripts/04_ab_test_and_simulator.py
