@@ -1,0 +1,13 @@
+kitchen_area,zone_name,road_distance_km,total_orders,avg_rider_inr,avg_eta_mins,avg_cm_inr,pct_loss_making
+Koramangala,BTM Layout,9.75,1522,88.67,36.9,8.96,22.86
+Whitefield,Marathahalli,7.27,956,72.7,28.1,17.29,23.12
+Whitefield,Brookefield,6.07,919,64.63,25.7,26.22,20.35
+HSR Layout,Haralur,5.19,1008,59.11,47.7,18.79,24.11
+HSR Layout,Bellandur,5.03,987,58.39,26.7,27.28,19.86
+Whitefield,Kadugodi,4.94,853,57.7,25.6,34.02,17.58
+HSR Layout,Bommanahalli,4.33,1033,53.35,28.4,37.38,17.42
+Indiranagar,CV Raman Nagar,3.83,1447,50.25,23.3,47.95,16.86
+Koramangala,Adugodi,2.66,1526,42.66,22.7,53.52,17.04
+Indiranagar,Domlur,2.62,1417,42.21,22.5,49.88,17.43
+Indiranagar,Ulsoor,1.98,1411,38.18,20.1,61.35,15.17
+Koramangala,Ejipura,1.74,1586,36.54,20.7,61.56,16.33

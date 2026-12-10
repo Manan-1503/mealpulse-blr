@@ -1,0 +1,4 @@
+first_order_eta_bucket,users_count,repeat_user_pct,sub_conv_pct,avg_orders_per_user,avg_ltv_cm_inr
+1. <=35 mins (Fast),3464,64.32,19.92,3.62,151.43
+2. 36-45 mins (Moderate),486,61.52,20.58,3.59,118.21
+3. >45 mins (Delayed),250,30.8,9.6,1.52,-33.17

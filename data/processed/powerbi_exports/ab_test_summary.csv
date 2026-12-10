@@ -1,0 +1,7 @@
+metric_category,metric,control_value,variant_value,abs_diff,rel_lift_pct,p_value,ci_95,stat_sig
+Primary,Subscription Conversion (%),14.51,24.14,9.64,66.42,0.0,"[+7.27pp, +12.00pp]",YES (p<0.05)
+Primary,4-Month Net LTV CM / User (INR),201.92,72.81,-129.11,-63.94,0.0,"[Rs -146.49, Rs -111.73]",YES (p<0.05)
+Secondary,Repeat User Rate (%),60.34,63.62,3.29,5.45,0.02826,"[+0.35pp, +6.22pp]",YES (p<0.05)
+Trade-Off,Order 1 Contribution Margin (INR),38.24,-143.23,-181.47,-474.57,0.0,"[Rs -183.76, Rs -179.18]",YES (p<0.05)
+Guardrail,Order 1 Cancel Rate (%),3.33,3.06,-0.27,-8.01,0.623221,"[-1.33pp, +0.80pp]",NO
+Guardrail,Order 1 Avg Delivery ETA (mins),27.28,26.96,-0.32,-1.18,0.255076,"[-0.87m, +0.23m]",NO

@@ -1,0 +1,4 @@
+order_channel,order_type,total_orders,canceled_orders,cancel_rate_pct,avg_gov_inr,avg_discount_inr,avg_comm_inr,avg_rider_inr,avg_cm_inr,total_cm_inr,pct_loss_making
+Direct App,Subscription,7307,214,2.93,240.39,0.0,0.0,54.1,71.98,525930.0,2.93
+Aggregator,One-Off,2373,86,3.62,268.05,26.58,64.33,55.1,28.77,68283.0,13.53
+Direct App,One-Off,4985,154,3.09,248.88,106.1,0.0,53.91,-4.11,-20512.0,44.41

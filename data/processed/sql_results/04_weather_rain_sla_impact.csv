@@ -1,0 +1,4 @@
+rain_category,total_orders,avg_prep_mins,avg_eta_mins,cancel_rate_pct,avg_rider_inr,avg_cm_inr,total_cm_inr
+Dry,11551,14.8,25.5,2.42,50.81,43.34,500664.0
+Light Rain,3002,15.1,31.6,5.43,66.09,24.42,73322.0
+Heavy Rain,112,14.3,38.5,10.71,84.77,-2.55,-285.0

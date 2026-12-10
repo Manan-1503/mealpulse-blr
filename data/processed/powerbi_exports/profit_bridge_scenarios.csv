@@ -1,0 +1,7 @@
+scenario_step,incremental_4m_inr,cumulative_net_profit_4m_inr,annualized_net_profit_inr
+0. Current Baseline (4 Months),0.0,-3594949.25,-10784848.0
+1. + Ship A/B Winner (Free Sample -> Subs),-267911.0,-3862860.25,-11588581.0
+2. + Distance Fee (+Rs 20 for >5.5 km),31738.0,-3831122.25,-11493367.0
+3. + Rain Surge Recovery (+Rs 20 Heavy Rain),983.0,-3830139.25,-11490418.0
+4. + Smart Holiday & Prep Forecasting,29950.0,-3800189.25,-11400568.0
+5. + Shift 25% Aggregator Orders to Direct,36736.0,-3763453.25,-11290360.0

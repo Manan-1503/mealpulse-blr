@@ -1,0 +1,5 @@
+kitchen_id,area,total_orders,gross_rev_inr,avg_cm_per_order,total_cm_inr,total_wastage_inr,fixed_cost_4m_inr,net_profit_4m_inr,avg_monthly_orders,monthly_breakeven_orders
+K1,Indiranagar,4275,1031580.0,53.01,226625.0,29766.0,1040000.0,-843141.0,1069.0,4905.0
+K4,Whitefield,2728,651825.0,25.53,69650.0,23124.0,920000.0,-873474.0,682.0,9009.0
+K3,HSR Layout,3028,716200.0,27.9,84480.0,23944.0,960000.0,-899464.0,757.0,8602.0
+K2,Koramangala,4634,1119570.0,41.64,192946.0,31816.0,1140000.0,-978870.0,1159.0,6844.0

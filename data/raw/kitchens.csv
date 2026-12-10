@@ -1,0 +1,5 @@
+kitchen_id,kitchen_name,area,latitude,longitude,monthly_fixed_cost_inr,max_hourly_capacity
+K1,MealPulse Indiranagar,Indiranagar,12.9784,77.6408,260000,42
+K2,MealPulse Koramangala,Koramangala,12.9352,77.6245,285000,45
+K3,MealPulse HSR Layout,HSR Layout,12.9121,77.6446,240000,38
+K4,MealPulse Whitefield,Whitefield,12.9698,77.75,230000,35

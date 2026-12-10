@@ -1,0 +1,11 @@
+order_intent,stage_order,event_name,sessions,step_conv_pct,overall_conv_pct
+One-Off,1,app_open,28090,100.0,100.0
+One-Off,2,menu_view,22275,79.3,79.3
+One-Off,3,add_to_cart,16149,72.5,57.49
+One-Off,4,checkout_start,11488,71.14,40.9
+One-Off,5,order_placed,7358,64.05,26.19
+Subscription,1,app_open,17371,100.0,100.0
+Subscription,2,menu_view,15620,89.92,89.92
+Subscription,3,add_to_cart,13183,84.4,75.89
+Subscription,4,checkout_start,10916,82.8,62.84
+Subscription,5,order_placed,7307,66.94,42.06
